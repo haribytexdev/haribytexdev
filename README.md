@@ -18,7 +18,7 @@
 - 🌐 Main focus: full-stack web development with the **MERN stack**
 - ⚙️ Exploring **DevOps** (Git, Docker, CI/CD) to ship and deploy my projects properly
 - 🌱 Currently improving my projects with proper documentation, Docker setup and live deployments
-- 🎯 Looking for: **[Internship / Junior Developer role / Freelance work]** ← _edit this line_
+- 🎯 Looking for: **[Internship / Junior Developer role / Freelance work]** 
 
 ---
 
